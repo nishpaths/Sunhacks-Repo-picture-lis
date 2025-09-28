@@ -1,0 +1,16 @@
+{
+    "hosting": {
+      "public": "marketplace-host",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "/",
+          "destination": "/login.html"
+        }
+      ]
+    }
+  }
